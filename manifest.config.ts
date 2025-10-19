@@ -17,10 +17,11 @@ export default defineManifest({
   permissions: [
     'sidePanel',
     'contentSettings',
+    "storage",
   ],
   content_scripts: [{
     js: ['src/content/main.tsx'],
-    matches: ['https://*/*'],
+    matches: ['https://annict.com/*'],
   }],
   side_panel: {
     default_path: 'src/sidepanel/index.html',
